@@ -1,0 +1,92 @@
+
+FEVER PROFORMA - PATIENT DATA
+
+PATIENT INFORMATION:
+- Name: aadarsh
+- Age: 23
+- Gender: Male
+- Date: 2025-09-22
+- Occupation: student
+- Address: new york
+
+CHIEF COMPLAINT:
+- Fever Present: Yes
+- Duration: 2 days
+- Onset: Gradual
+
+HISTORY OF PRESENTING ILLNESS:
+1. Characteristics of Fever:
+   - Frequency: Comes and goes
+   - Timing: Both
+   - Maximum Temperature: Not provided
+
+2. Associated Symptoms:
+   - Chills and Shivering: Yes
+   - Sweating: Yes
+   - Fatigue: Yes
+   - Headache: Yes
+   - Muscle Pain: Yes
+   - Joint Pain: Yes
+   - Rash: No
+   
+   - Cough: Yes
+      - Sputum Present: Yes
+   - Sore Throat: Yes
+   - Nasal Discharge: Yes
+   - Abdominal Pain: Yes
+   - Nausea/Vomiting: Yes
+   - Diarrhea: Yes
+   - Urinary Symptoms: Yes
+
+3. Fever Progression: Worsening
+
+PAST MEDICAL HISTORY:
+- Chronic Illnesses: hypertension
+- Previous Fever/Infections: none
+
+MEDICATION HISTORY:
+- Allergies: none
+- Current Medications: none
+- Fever Treatment History: none
+
+SOCIAL HISTORY:
+- Smoking: No
+- Alcohol: No
+- Travel History: none
+- Living Conditions: overcrowding
+
+EXPOSURE HISTORY:
+- Contact with Sick Individuals: yes, my roommate is sick
+- Mosquito/Vector Exposure: none
+- Contaminated Food/Water Exposure: maybe
+
+ADDITIONAL NOTES:
+None
+
+PROVISIONAL DIAGNOSIS AND NEXT STEPS:
+
+Provisional Diagnosis:
+Given the patient's symptoms of fever, chills, fatigue, headache, muscle and joint pain, cough with sputum, sore throat, nasal discharge, abdominal pain, nausea/vomiting, diarrhea, and urinary symptoms, there are several possible diagnoses to consider. These include viral infections such as influenza, bacterial infections such as typhoid or urinary tract infection (UTI), and waterborne diseases like cholera or amoebiasis. The patient's living conditions (overcrowding) and potential exposure to contaminated food/water increase the risk for these conditions.
+
+Next Steps:
+1. Investigations: To narrow down the diagnosis, the following investigations are recommended:
+   - Complete Blood Count (CBC) to check for signs of infection or inflammation.
+   - Blood cultures to identify any bacterial infection.
+   - Urine analysis to rule out UTI.
+   - Stool analysis to rule out waterborne diseases.
+   - Throat swab for culture or PCR testing to identify potential respiratory pathogens.
+   - Serology for common viral infections like influenza.
+
+2. Symptomatic Treatment: While awaiting results, symptomatic treatment can be initiated. This includes antipyretics for fever, adequate hydration, and rest. 
+
+3. Follow-up: The patient should be advised to return immediately if symptoms worsen or if there is no improvement within 48 hours. 
+
+4. Prevention: Given the patient's living conditions, he should be counseled on the importance of personal hygiene, safe food/water practices, and avoiding close contact with sick individuals to prevent future infections.
+
+5. Further Management: Once the results of the investigations are available, targeted treatment can be initiated based on the identified pathogen. This may include specific antibiotics for bacterial infections or antiviral drugs for viral infections. 
+
+6. Hypertension Management: As the patient has a history of hypertension, it is important to monitor his blood pressure and ensure that it is well controlled, especially during this period of illness. 
+
+Additional information that would be helpful includes the patient's vaccination history, more details about the sick roommate's symptoms and diagnosis, and any recent changes in diet or eating habits.
+
+Assessment completed on: 2025-09-22 19:56:52

@@ -1,0 +1,90 @@
+
+FEVER PROFORMA - PATIENT DATA
+
+PATIENT INFORMATION:
+- Name: Priya Sharma
+- Age: 28
+- Gender: Female
+- Date: 2025-09-21
+- Occupation: Software Engineer
+- Address: Whitefield, Bangalore, Karnataka
+
+CHIEF COMPLAINT:
+- Fever Present: Yes
+- Duration: 4 days
+- Onset: Gradual
+
+HISTORY OF PRESENTING ILLNESS:
+1. Characteristics of Fever:
+   - Frequency: Comes and goes
+   - Timing: Evening and night
+   - Maximum Temperature: 102.5°F
+
+2. Associated Symptoms:
+   - Chills and Shivering: Yes
+   - Sweating: Yes
+   - Fatigue: Yes
+   - Headache: Yes
+   - Muscle Pain: Yes
+   - Joint Pain: No
+   - Rash: No
+   
+   - Cough: Yes
+      - Sputum Present: Yes
+   - Sore Throat: Yes
+   - Nasal Discharge: Yes
+   - Abdominal Pain: No
+   - Nausea/Vomiting: No
+   - Diarrhea: No
+   - Urinary Symptoms: No
+
+3. Fever Progression: Worsening
+
+PAST MEDICAL HISTORY:
+- Chronic Illnesses: None
+- Previous Fever/Infections: Common cold 3 months ago
+
+MEDICATION HISTORY:
+- Allergies: No known allergies
+- Current Medications: None
+- Fever Treatment History: Paracetamol 650mg twice daily for 2 days
+
+SOCIAL HISTORY:
+- Smoking: No
+- Alcohol: Occasionally
+- Travel History: No recent travel outside Bangalore
+- Living Conditions: Apartment in tech park area, good sanitation
+
+EXPOSURE HISTORY:
+- Contact with Sick Individuals: Yes, office colleague had similar symptoms last week
+- Mosquito/Vector Exposure: Moderate exposure during evening walks in park
+- Contaminated Food/Water Exposure: Had street food 5 days ago
+
+ADDITIONAL NOTES:
+Works in AC office, feels worse in evenings, concerned about work deadlines
+
+PROVISIONAL DIAGNOSIS AND NEXT STEPS:
+
+Provisional Diagnosis:
+Based on the presented symptoms, the patient's condition could be attributed to a few possible diagnoses:
+
+1. Viral Fever/Upper Respiratory Tract Infection (URTI): The patient's symptoms such as fever, chills, fatigue, headache, muscle pain, cough with sputum, sore throat, and nasal discharge are consistent with a viral infection, possibly an URTI. The patient's history of contact with a sick individual at her workplace also supports this diagnosis.
+
+2. Malaria: The pattern of fever (coming and going, peaking in the evening and night) along with chills, sweating, and fatigue could suggest malaria, especially considering the patient's moderate exposure to mosquitoes during evening walks in the park.
+
+Next Steps:
+1. Investigations: To confirm the diagnosis, the following investigations are recommended:
+   - Complete Blood Count (CBC) to check for any signs of infection.
+   - Malaria Parasite (MP) test to rule out malaria.
+   - Throat swab culture to identify any bacterial pathogens if URTI is suspected.
+   - Chest X-ray if the cough persists or worsens, to rule out any lower respiratory tract involvement.
+
+2. Management: Continue symptomatic treatment with Paracetamol for fever. Encourage the patient to maintain hydration and rest. If the fever persists or worsens, consider empirical antibiotic therapy under medical supervision.
+
+3. Follow-up: The patient should be advised to follow up in 2-3 days or sooner if symptoms worsen. The follow-up will be based on the results of the investigations and the patient's response to the treatment.
+
+4. Prevention: Advise the patient on preventive measures such as using mosquito repellents during evening walks and maintaining good hand hygiene to avoid viral infections.
+
+In case the investigations do not support these diagnoses, further investigations may be needed based on the patient's symptom progression.
+
+Assessment completed on: 2025-09-21 18:44:29

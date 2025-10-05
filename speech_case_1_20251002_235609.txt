@@ -1,0 +1,100 @@
+CASE 1: Case 1 - Viral Fever
+============================================================
+
+FEVER PROFORMA - PATIENT DATA
+
+PATIENT INFORMATION:
+- Name: Anita Patel
+- Age: 29
+- Gender: Female
+- Date: 2025-10-02
+- Occupation: Teacher
+- Address: Mumbai
+
+CHIEF COMPLAINT:
+- Fever Present: Yes
+- Duration: 4 days
+- Onset: Gradual
+
+HISTORY OF PRESENTING ILLNESS:
+1. Characteristics of Fever:
+   - Frequency: Not mentioned
+   - Timing: Evenings and nights
+   - Maximum Temperature: 103 degrees Fahrenheit
+
+2. Associated Symptoms:
+   - Chills and Shivering: Yes
+   - Sweating: Yes
+   - Fatigue: Yes
+   - Headache: Yes
+   - Muscle Pain: Yes
+   - Joint Pain: No
+   - Rash: No
+      - Rash Description: Not mentioned
+   - Cough: Yes
+      - Sputum Present: No
+   - Sore Throat: Yes
+   - Nasal Discharge: Yes
+   - Abdominal Pain: No
+   - Nausea/Vomiting: No
+   - Diarrhea: No
+   - Urinary Symptoms: No
+
+3. Fever Progression: Worsening
+
+PAST MEDICAL HISTORY:
+- Chronic Illnesses: No
+- Previous Fever/Infections: Not mentioned
+
+MEDICATION HISTORY:
+- Allergies: No
+- Current Medications: Paracetamol 650mg twice daily
+- Fever Treatment History: Paracetamol 650mg twice daily
+
+SOCIAL HISTORY:
+- Smoking: No
+- Alcohol: No
+- Travel History: Not mentioned
+- Living Conditions: Crowded area of Mumbai
+
+EXPOSURE HISTORY:
+- Contact with Sick Individuals: Yes
+- Mosquito/Vector Exposure: Not mentioned
+- Contaminated Food/Water Exposure: Yes
+
+ADDITIONAL NOTES:
+She's very worried because she has to take care of her elderly mother.
+
+ORIGINAL PATIENT DESCRIPTION:
+The patient is Anita Patel, a 29-year-old female teacher from Mumbai. 
+                She has been having fever for the past 4 days. The fever started gradually 
+                and is present mostly in the evenings and nights. Her maximum temperature 
+                was 103 degrees Fahrenheit. She has severe chills, profuse sweating, 
+                extreme fatigue, and bad headache. She also has muscle pain all over her body.
+                She has a dry cough but no sputum, and her throat is very sore. 
+                She has nasal congestion with some discharge. The fever is getting worse day by day.
+                She has no chronic medical problems and no known allergies. 
+                She took paracetamol 650mg twice daily but it's not helping much.
+                She doesn't smoke or drink alcohol. She lives in a crowded area of Mumbai.
+                Many students in her school had similar fever last week. 
+                She had street food from a vendor near her school 5 days ago.
+                She's very worried because she has to take care of her elderly mother.
+
+PROVISIONAL DIAGNOSIS AND NEXT STEPS:
+
+Provisional Diagnosis:
+Based on the data provided, the patient's symptoms are suggestive of a viral or bacterial upper respiratory tract infection, possibly influenza or streptococcal pharyngitis. The presence of fever, chills, fatigue, headache, muscle pain, cough, sore throat, and nasal discharge are common symptoms of these conditions. The fact that many students in her school had similar symptoms last week suggests a possible outbreak of a contagious disease. The patient's exposure to contaminated food also raises the possibility of a foodborne illness, although the absence of gastrointestinal symptoms makes this less likely.
+
+Next Steps:
+1. Investigations: The patient should undergo a complete blood count (CBC) to assess for leukocytosis, which may indicate a bacterial infection. A throat swab for culture and sensitivity can help identify a bacterial cause like Streptococcus. If influenza is suspected, a rapid influenza diagnostic test (RIDT) can be performed. Given the patient's exposure to contaminated food, stool culture can be considered, despite the absence of gastrointestinal symptoms.
+
+2. Management: The patient should continue taking paracetamol for fever and pain relief. If a bacterial infection is confirmed or highly suspected, antibiotics may be prescribed. Adequate rest and hydration are also important.
+
+3. Follow-up: The patient should be advised to return if symptoms worsen or do not improve within a few days. If a bacterial infection is confirmed, a follow-up visit after completion of antibiotics is recommended to ensure resolution of the infection.
+
+4. Prevention: Given the patient's living conditions and occupation, she should be advised on preventive measures such as regular hand washing, avoiding close contact with sick individuals, and proper food hygiene.
+
+Additional Information Needed:
+Further information on the patient's travel history and mosquito/vector exposure would be helpful to rule out diseases like malaria and dengue, which are common in India. Information on the nature of the fever (continuous, intermittent, or remittent) would also be useful.
+
+Assessment completed: 2025-10-02 23:56:09

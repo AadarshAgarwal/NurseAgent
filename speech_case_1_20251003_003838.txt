@@ -1,0 +1,99 @@
+CASE 1: Case 1 - Viral Fever
+============================================================
+
+FEVER PROFORMA - PATIENT DATA
+
+PATIENT INFORMATION:
+- Name: Anita Patel
+- Age: 29
+- Gender: female
+- Date: 2025-10-03
+- Occupation: teacher
+- Address: Mumbai
+
+CHIEF COMPLAINT:
+- Fever Present: Yes
+- Duration: 4 days
+- Onset: Gradual
+
+HISTORY OF PRESENTING ILLNESS:
+1. Characteristics of Fever:
+   - Frequency: Not mentioned
+   - Timing: Evenings and nights
+   - Maximum Temperature: 103 degrees Fahrenheit
+
+2. Associated Symptoms:
+   - Chills and Shivering: Yes
+   - Sweating: Yes
+   - Fatigue: Yes
+   - Headache: Yes
+   - Muscle Pain: Yes
+   - Joint Pain: No
+   - Rash: No
+      - Rash Description: Not mentioned
+   - Cough: Yes
+      - Sputum Present: No
+   - Sore Throat: Yes
+   - Nasal Discharge: Yes
+   - Abdominal Pain: No
+   - Nausea/Vomiting: No
+   - Diarrhea: No
+   - Urinary Symptoms: No
+
+3. Fever Progression: worsening
+
+PAST MEDICAL HISTORY:
+- Chronic Illnesses: No
+- Previous Fever/Infections: Not mentioned
+
+MEDICATION HISTORY:
+- Allergies: No
+- Current Medications: paracetamol 650mg twice daily
+- Fever Treatment History: paracetamol 650mg twice daily
+
+SOCIAL HISTORY:
+- Smoking: No
+- Alcohol: No
+- Travel History: Not mentioned
+- Living Conditions: crowded area of Mumbai
+
+EXPOSURE HISTORY:
+- Contact with Sick Individuals: Yes
+- Mosquito/Vector Exposure: Not mentioned
+- Contaminated Food/Water Exposure: Yes
+
+ADDITIONAL NOTES:
+She's very worried because she has to take care of her elderly mother.
+
+ORIGINAL PATIENT DESCRIPTION:
+The patient is Anita Patel, a 29-year-old female teacher from Mumbai. 
+                She has been having fever for the past 4 days. The fever started gradually 
+                and is present mostly in the evenings and nights. Her maximum temperature 
+                was 103 degrees Fahrenheit. She has severe chills, profuse sweating, 
+                extreme fatigue, and bad headache. She also has muscle pain all over her body.
+                She has a dry cough but no sputum, and her throat is very sore. 
+                She has nasal congestion with some discharge. The fever is getting worse day by day.
+                She has no chronic medical problems and no known allergies. 
+                She took paracetamol 650mg twice daily but it's not helping much.
+                She doesn't smoke or drink alcohol. She lives in a crowded area of Mumbai.
+                Many students in her school had similar fever last week. 
+                She had street food from a vendor near her school 5 days ago.
+                She's very worried because she has to take care of her elderly mother.
+
+PROVISIONAL DIAGNOSIS AND NEXT STEPS:
+
+Provisional Diagnosis:
+Based on the presented symptoms and history, the patient, Anita Patel, may be suffering from a viral respiratory infection, such as influenza or a similar upper respiratory tract infection. The symptoms of fever, chills, sweating, fatigue, headache, muscle pain, cough, sore throat, and nasal discharge are common in these conditions. The fact that many students in her school had similar symptoms last week supports this diagnosis, as these infections are often highly contagious. 
+
+However, given the patient's location and exposure history, it's also important to consider other endemic diseases such as dengue, malaria, and typhoid. The absence of a rash and urinary symptoms makes dengue less likely, while the lack of abdominal pain and diarrhea makes typhoid less probable. Malaria could present with similar symptoms, but the absence of a specific pattern to the fevers (such as cyclical fevers) makes it less likely.
+
+Next Steps:
+1. Investigations: The patient should undergo a complete blood count (CBC) to assess for leukocytosis or leukopenia, which could help differentiate between a bacterial or viral infection. Blood cultures should be taken to rule out bacteremia. A rapid influenza diagnostic test (RIDT) could confirm a diagnosis of influenza. If these tests are inconclusive, further testing for endemic diseases such as dengue, malaria, and typhoid may be warranted.
+
+2. Management: The patient should continue taking paracetamol for fever and pain relief. Rest and hydration are also important. If a viral respiratory infection is confirmed, symptomatic treatment should continue, as most viral infections resolve on their own. If a bacterial infection is suspected or confirmed, appropriate antibiotics should be started.
+
+3. Follow-up: The patient should be advised to return if symptoms worsen or do not improve within a week, or sooner if new symptoms develop. Given her exposure to a crowded area and her responsibility towards her elderly mother, she should be advised on infection control measures, such as hand hygiene and wearing a mask, to prevent transmission.
+
+4. Additional Information: More information about her travel history and mosquito/vector exposure would be helpful in ruling out other endemic diseases. It would also be beneficial to know more about the symptoms and diagnoses of the sick individuals she has been in contact with.
+
+Assessment completed: 2025-10-03 00:38:38

@@ -1,0 +1,92 @@
+
+FEVER PROFORMA - PATIENT DATA
+
+PATIENT INFORMATION:
+- Name: aadarsh
+- Age: 23
+- Gender: Male
+- Date: 2025-09-21
+- Occupation: student
+- Address: new york
+
+CHIEF COMPLAINT:
+- Fever Present: Yes
+- Duration: 3 days
+- Onset: Gradual
+
+HISTORY OF PRESENTING ILLNESS:
+1. Characteristics of Fever:
+   - Frequency: Comes and goes
+   - Timing: Both
+   - Maximum Temperature: 101F
+
+2. Associated Symptoms:
+   - Chills and Shivering: Yes
+   - Sweating: Yes
+   - Fatigue: Yes
+   - Headache: No
+   - Muscle Pain: No
+   - Joint Pain: No
+   - Rash: No
+   
+   - Cough: No
+   
+   - Sore Throat: Yes
+   - Nasal Discharge: No
+   - Abdominal Pain: No
+   - Nausea/Vomiting: No
+   - Diarrhea: No
+   - Urinary Symptoms: No
+
+3. Fever Progression: Unchanged
+
+PAST MEDICAL HISTORY:
+- Chronic Illnesses: None
+- Previous Fever/Infections: None
+
+MEDICATION HISTORY:
+- Allergies: No known allergies
+- Current Medications: None
+- Fever Treatment History: None
+
+SOCIAL HISTORY:
+- Smoking: No
+- Alcohol: No
+- Travel History: none
+- Living Conditions: overcrowding
+
+EXPOSURE HISTORY:
+- Contact with Sick Individuals: yes
+- Mosquito/Vector Exposure: no
+- Contaminated Food/Water Exposure: no
+
+ADDITIONAL NOTES:
+None
+
+PROVISIONAL DIAGNOSIS AND NEXT STEPS:
+
+Provisional Diagnosis:
+The patient, a 23-year-old male student named Aadarsh, presents with a 3-day history of fever, chills, shivering, sweating, fatigue, and a sore throat. Given the patient's symptoms, the absence of a travel history, and the lack of exposure to mosquitoes or contaminated food/water, the provisional diagnosis could be a common viral infection, such as influenza or another upper respiratory tract infection. 
+
+Next Steps:
+1. Investigations: 
+   - Complete Blood Count (CBC): To assess the general health of the patient and to look for signs of infection.
+   - Throat swab culture: To identify any bacterial or viral pathogens that may be causing the symptoms.
+   - Rapid Influenza Diagnostic Test (RIDT): To confirm or rule out influenza.
+   
+2. Management: 
+   - Symptomatic treatment: Advise the patient to rest, stay hydrated, and use over-the-counter antipyretics like paracetamol to manage fever.
+   - If the throat culture or RIDT comes back positive for a bacterial infection or influenza, respectively, appropriate antimicrobial or antiviral therapy should be initiated.
+
+3. Follow-up: 
+   - If the patient's symptoms persist or worsen despite symptomatic treatment, or if the test results indicate a specific infection requiring treatment, the patient should be asked to return for a follow-up visit.
+   - If the patient's symptoms resolve and the test results do not indicate a need for further treatment, no follow-up visit may be necessary.
+
+4. Prevention: 
+   - The patient should be educated on the importance of hand hygiene and avoiding close contact with sick individuals to prevent the spread of infection.
+   - Given the patient's living conditions (overcrowding), he should be advised on measures to reduce the risk of infection transmission, such as wearing a mask and maintaining good ventilation in shared spaces.
+
+Additional Information Needed:
+The patient's vaccination history would be helpful in further narrowing down the differential diagnosis. Information on the health status of the individuals he had contact with (e.g., whether they had similar symptoms or a confirmed diagnosis) would also be useful.
+
+Assessment completed on: 2025-09-21 18:49:34

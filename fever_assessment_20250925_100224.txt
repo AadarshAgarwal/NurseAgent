@@ -1,0 +1,90 @@
+
+FEVER PROFORMA - PATIENT DATA
+
+PATIENT INFORMATION:
+- Name: aadarsh
+- Age: 23
+- Gender: Male
+- Date: 2025-09-25
+- Occupation: student
+- Address: new york
+
+CHIEF COMPLAINT:
+- Fever Present: Yes
+- Duration: 2 days
+- Onset: Gradual
+
+HISTORY OF PRESENTING ILLNESS:
+1. Characteristics of Fever:
+   - Frequency: Constantly present
+   - Timing: Both
+   - Maximum Temperature: 100 F
+
+2. Associated Symptoms:
+   - Chills and Shivering: Yes
+   - Sweating: No
+   - Fatigue: Yes
+   - Headache: No
+   - Muscle Pain: No
+   - Joint Pain: No
+   - Rash: No
+   
+   - Cough: Yes
+      - Sputum Present: No
+   - Sore Throat: No
+   - Nasal Discharge: No
+   - Abdominal Pain: No
+   - Nausea/Vomiting: No
+   - Diarrhea: No
+   - Urinary Symptoms: No
+
+3. Fever Progression: Unchanged
+
+PAST MEDICAL HISTORY:
+- Chronic Illnesses: None
+- Previous Fever/Infections: None
+
+MEDICATION HISTORY:
+- Allergies: No known allergies
+- Current Medications: None
+- Fever Treatment History: None
+
+SOCIAL HISTORY:
+- Smoking: No
+- Alcohol: No
+- Travel History: No recent travel
+- Living Conditions: Not specified
+
+EXPOSURE HISTORY:
+- Contact with Sick Individuals: No
+- Mosquito/Vector Exposure: No
+- Contaminated Food/Water Exposure: No
+
+ADDITIONAL NOTES:
+None
+
+PROVISIONAL DIAGNOSIS AND NEXT STEPS:
+
+Provisional Diagnosis:
+The patient presents with a low-grade fever of 100 F, chills, fatigue, and a cough without sputum. Given the absence of other specific symptoms such as rash, joint pain, abdominal pain, or urinary symptoms, and considering the patient's age and occupation, the most likely provisional diagnosis is a viral respiratory infection. 
+
+However, it's important to consider other differential diagnoses such as bacterial pneumonia, early-stage malaria, or dengue fever, even though the patient has no recent travel history or mosquito/vector exposure. 
+
+Next Steps:
+1. Further Investigations: To confirm the diagnosis, the following investigations are recommended:
+   - Complete Blood Count (CBC): To check for any signs of infection or inflammation.
+   - Chest X-ray: To rule out pneumonia.
+   - Malaria Parasite (MP) test: To rule out malaria, even though the patient has no known mosquito exposure.
+   - Dengue NS1 antigen and IgM antibody test: To rule out dengue, even though the patient has no known mosquito exposure.
+
+2. Symptomatic Treatment: Start the patient on symptomatic treatment for fever and cough. This includes:
+   - Paracetamol: For fever and chills.
+   - Cough suppressants: If the cough is causing discomfort.
+
+3. Follow-up Care: Schedule a follow-up appointment in 3-5 days to review the results of the investigations and assess the patient's response to the symptomatic treatment. If the fever persists or if new symptoms develop, further diagnostic evaluation may be necessary.
+
+4. Health Education: Advise the patient on the importance of hydration and rest. Educate the patient about the signs of worsening symptoms that should prompt immediate medical attention, such as difficulty breathing, severe fatigue, or a significantly higher fever.
+
+Please note that this plan is based on the current available information. Additional information about the patient's living conditions, recent contacts, and detailed exposure history could potentially alter this plan.
+
+Assessment completed on: 2025-09-25 10:02:24

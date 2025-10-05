@@ -1,0 +1,91 @@
+
+FEVER PROFORMA - PATIENT DATA
+
+PATIENT INFORMATION:
+- Name: aadarsh
+- Age: 23
+- Gender: Male
+- Date: 2025-09-22
+- Occupation: student
+- Address: new york
+
+CHIEF COMPLAINT:
+- Fever Present: No
+- Duration: 0 days
+- Onset: Gradual
+
+HISTORY OF PRESENTING ILLNESS:
+1. Characteristics of Fever:
+   - Frequency: Comes and goes
+   - Timing: Both
+   - Maximum Temperature: 92 F
+
+2. Associated Symptoms:
+   - Chills and Shivering: No
+   - Sweating: No
+   - Fatigue: No
+   - Headache: No
+   - Muscle Pain: No
+   - Joint Pain: No
+   - Rash: No
+   
+   - Cough: No
+   
+   - Sore Throat: No
+   - Nasal Discharge: No
+   - Abdominal Pain: No
+   - Nausea/Vomiting: No
+   - Diarrhea: No
+   - Urinary Symptoms: No
+
+3. Fever Progression: Improving
+
+PAST MEDICAL HISTORY:
+- Chronic Illnesses: hypertension
+- Previous Fever/Infections: none
+
+MEDICATION HISTORY:
+- Allergies: none
+- Current Medications: none
+- Fever Treatment History: none
+
+SOCIAL HISTORY:
+- Smoking: No
+- Alcohol: No
+- Travel History: none
+- Living Conditions: overcrowding
+
+EXPOSURE HISTORY:
+- Contact with Sick Individuals: yes, my roommate is sick
+- Mosquito/Vector Exposure: none
+- Contaminated Food/Water Exposure: maybe
+
+ADDITIONAL NOTES:
+None
+
+PROVISIONAL DIAGNOSIS AND NEXT STEPS:
+
+PROVISIONAL DIAGNOSIS:
+
+Based on the provided information, it is difficult to provide a definitive diagnosis as the patient is currently not presenting with fever or any other symptoms. The maximum recorded temperature of 92 F is below normal body temperature, which could be a data error. The patient's history of contact with a sick individual could suggest a possible infectious cause, but without more specific symptoms, it is challenging to narrow down the possibilities. 
+
+NEXT STEPS:
+
+1. Clarification and Additional Information: Confirm the patient's temperature reading and inquire about the symptoms and diagnosis of the sick roommate. Also, gather more information on the possible exposure to contaminated food or water.
+
+2. Investigations: If the patient develops fever or other symptoms, consider the following tests based on the symptoms:
+   - Complete Blood Count (CBC): To check for signs of infection.
+   - Urinalysis: If urinary symptoms develop.
+   - Stool test: If gastrointestinal symptoms develop.
+   - Throat swab: If respiratory symptoms develop.
+   - Blood cultures: If fever persists without a clear source.
+
+3. Management: Currently, no specific treatment is required as the patient is asymptomatic. Advise the patient to maintain good hygiene, especially given the overcrowded living conditions and potential exposure to a sick individual.
+
+4. Follow-up: Schedule a follow-up appointment or advise the patient to return if he develops fever or other symptoms. Monitor the patient's blood pressure regularly due to his history of hypertension.
+
+5. Health Education: Educate the patient about the importance of hand hygiene, safe food and water practices, and seeking medical attention promptly if symptoms develop. 
+
+Remember, this advice is based on the limited information provided and might change as more details or symptoms emerge.
+
+Assessment completed on: 2025-09-22 19:57:59

@@ -1,0 +1,97 @@
+
+FEVER PROFORMA - PATIENT DATA
+
+PATIENT INFORMATION:
+- Name: aadarsh
+- Age: 23
+- Gender: Male
+- Date: 2025-09-22
+- Occupation: student
+- Address: new york
+
+CHIEF COMPLAINT:
+- Fever Present: Yes
+- Duration: 4 days
+- Onset: Gradual
+
+HISTORY OF PRESENTING ILLNESS:
+1. Characteristics of Fever:
+   - Frequency: Constantly present
+   - Timing: Both
+   - Maximum Temperature: 103 F
+
+2. Associated Symptoms:
+   - Chills and Shivering: Yes
+   - Sweating: Yes
+   - Fatigue: Yes
+   - Headache: No
+   - Muscle Pain: No
+   - Joint Pain: No
+   - Rash: No
+   
+   - Cough: Yes
+      - Sputum Present: Yes
+   - Sore Throat: Yes
+   - Nasal Discharge: No
+   - Abdominal Pain: No
+   - Nausea/Vomiting: No
+   - Diarrhea: No
+   - Urinary Symptoms: No
+
+3. Fever Progression: Worsening
+
+PAST MEDICAL HISTORY:
+- Chronic Illnesses: None
+- Previous Fever/Infections: none in post 1 year
+
+MEDICATION HISTORY:
+- Allergies: No known allergies
+- Current Medications: None
+- Fever Treatment History: None
+
+SOCIAL HISTORY:
+- Smoking: No
+- Alcohol: No
+- Travel History: None
+- Living Conditions: Overcrowding
+
+EXPOSURE HISTORY:
+- Contact with Sick Individuals: Not that i know of
+- Mosquito/Vector Exposure: No
+- Contaminated Food/Water Exposure: No
+
+ADDITIONAL NOTES:
+None
+
+PROVISIONAL DIAGNOSIS AND NEXT STEPS:
+
+Provisional Diagnosis:
+The patient presents with a four-day history of fever, chills, shivering, sweating, fatigue, cough with sputum, and sore throat. The absence of a rash, joint pain, muscle pain, and urinary symptoms makes conditions like dengue, malaria, and urinary tract infections less likely. The presence of cough with sputum and a sore throat suggests a respiratory infection. Considering the patient's symptoms and the overcrowded living conditions, the provisional diagnosis is a bacterial or viral respiratory tract infection.
+
+Next Steps:
+1. Investigations: 
+   - Complete Blood Count (CBC): To assess the white blood cell count, which can indicate an infection.
+   - Blood Culture: To identify any bacteria or fungi that may be causing the infection.
+   - Chest X-Ray: To rule out pneumonia.
+   - Sputum Culture and Sensitivity: To identify the causative organism and its antibiotic sensitivity pattern.
+   - Rapid Influenza Diagnostic Tests (RIDTs): To rule out influenza.
+   - COVID-19 RT-PCR test: Given the current global context, it is necessary to rule out COVID-19.
+
+2. Treatment: 
+   - Symptomatic treatment: Paracetamol for fever and discomfort, adequate hydration, and rest.
+   - If bacterial infection is confirmed by culture reports, appropriate antibiotics should be started based on the sensitivity pattern.
+   - If viral infection is confirmed (like influenza or COVID-19), antiviral treatment should be initiated as per the guidelines.
+
+3. Follow-up Care:
+   - The patient should be advised to isolate himself to prevent the spread of infection.
+   - Regular temperature monitoring and symptom assessment should be done.
+   - The patient should be advised to seek immediate medical attention if symptoms worsen or new symptoms appear.
+   - Follow-up consultation after the completion of the test results to adjust the treatment plan if necessary.
+
+4. Prevention:
+   - The patient should be educated about the importance of personal hygiene, including regular hand washing, wearing a mask, and maintaining social distance to prevent the spread of respiratory infections.
+   - The patient should be advised to avoid overcrowded places until recovery.
+
+Please note that this is a provisional diagnosis and the final diagnosis will depend on the results of the investigations.
+
+Assessment completed on: 2025-09-22 21:26:43

@@ -1,0 +1,123 @@
+QUICK SPEECH-TO-TEXT TEST RESULT
+==================================================
+
+Sample Input:
+
+        The patient is Maria Santos, 32 years old female teacher from Mumbai. 
+        She has fever for 4 days now. Fever started gradually and gets worse at night. 
+        Maximum temperature was 103 Fahrenheit. She has severe chills, sweating, 
+        headache and body ache. She also has dry cough and sore throat. 
+        She feels very tired and weak. The fever is getting worse. 
+        She has no medical problems and no allergies. She took paracetamol yesterday. 
+        She doesn't smoke. She lives in a good area. Her student had similar fever last week. 
+        She's worried about her classes.
+        
+
+Extracted Data:
+FEVER PROFORMA - PATIENT DATA
+
+PATIENT INFORMATION:
+- Name: Maria Santos
+- Age: 32
+- Gender: female
+- Date: 2025-10-03
+- Occupation: teacher
+- Address: Mumbai
+
+CHIEF COMPLAINT:
+- Fever Present: Yes
+- Duration: 4 days
+- Onset: Gradual
+
+HISTORY OF PRESENTING ILLNESS:
+1. Characteristics of Fever:
+   - Frequency: Not mentioned
+   - Timing: Night
+   - Maximum Temperature: 103 Fahrenheit
+
+2. Associated Symptoms:
+   - Chills and Shivering: Yes
+   - Sweating: Yes
+   - Fatigue: Yes
+   - Headache: Yes
+   - Muscle Pain: Not mentioned
+   - Joint Pain: Not mentioned
+   - Rash: No
+      - Rash Description: Not mentioned
+   - Cough: Yes
+      - Sputum Present: No
+   - Sore Throat: Yes
+   - Nasal Discharge: No
+   - Abdominal Pain: No
+   - Nausea/Vomiting: No
+   - Diarrhea: No
+   - Urinary Symptoms: No
+
+3. Fever Progression: worsening
+
+PAST MEDICAL HISTORY:
+- Chronic Illnesses: No
+- Previous Fever/Infections: Not mentioned
+
+MEDICATION HISTORY:
+- Allergies: No
+- Current Medications: paracetamol
+- Fever Treatment History: Not mentioned
+
+SOCIAL HISTORY:
+- Smoking: No
+- Alcohol: Not mentioned
+- Travel History: Not mentioned
+- Living Conditions: good area
+
+EXPOSURE HISTORY:
+- Contact with Sick Individuals: Yes
+- Mosquito/Vector Exposure: Not mentioned
+- Contaminated Food/Water Exposure: Not mentioned
+
+ADDITIONAL NOTES:
+Her student had similar fever last week. She's worried about her classes.
+
+ORIGINAL DESCRIPTION:
+The patient is Maria Santos, 32 years old female teacher from Mumbai. 
+        She has fever for 4 days now. Fever started gradually and gets worse at night. 
+        Maximum temperature was 103 Fahrenheit. She has severe chills, sweating, 
+        headache and body ache. She also has dry cough and sore throat. 
+        She feels very tired and weak. The fever is getting worse. 
+        She has no medical problems and no allergies. She took paracetamol yesterday. 
+        She doesn't smoke. She lives in a good area. Her student had similar fever last week. 
+        She's worried about her classes.
+
+AI Diagnosis:
+PROVISIONAL DIAGNOSIS AND NEXT STEPS:
+
+Provisional Diagnosis:
+Based on the provided information, the patient's symptoms are suggestive of a respiratory infection, possibly a viral one such as influenza. The presence of fever, chills, sweating, fatigue, headache, cough, and sore throat are typical symptoms. The fact that one of her students had a similar illness recently further supports this diagnosis. However, given the high fever and worsening condition, other possibilities like bacterial pneumonia, malaria, or dengue cannot be ruled out without further investigations.
+
+Next Steps:
+1. Investigations: 
+   - Complete Blood Count (CBC) to assess the overall health and detect a wide range of disorders, including infections and inflammation.
+   - Blood cultures to identify any bacteria or fungi that might be present.
+   - Malaria parasite identification test, if the patient has any history of mosquito exposure.
+   - Dengue serology, if the patient has any history of mosquito exposure.
+   - Chest X-ray to rule out pneumonia.
+   - Throat swab culture or rapid antigen test to identify potential bacterial or viral pathogens causing the sore throat and cough.
+
+2. Management: 
+   - Continue symptomatic treatment with paracetamol for fever and body aches.
+   - Ensure adequate hydration and rest.
+   - If bacterial infection is suspected or confirmed, appropriate antibiotics should be started as per the sensitivity report.
+   - If viral infection is confirmed (like influenza), antiviral medications may be considered.
+   - If malaria or dengue is confirmed, specific treatment should be initiated as per standard guidelines.
+
+3. Follow-up: 
+   - The patient should be advised to return for a follow-up visit in 2-3 days or sooner if symptoms worsen or new symptoms develop.
+   - The patient should be advised to seek immediate medical attention if she experiences severe symptoms such as difficulty breathing, severe chest pain, confusion, or persistent high fever.
+
+Additional Information Needed:
+- Detailed travel history.
+- Detailed exposure history, including mosquito/vector exposure and contact with sick individuals.
+- Detailed history of the student's illness.
+- Any other symptoms not mentioned in the proforma.
+
+Test completed: 2025-10-03 00:59:36

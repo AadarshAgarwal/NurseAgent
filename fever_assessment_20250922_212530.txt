@@ -1,0 +1,84 @@
+
+FEVER PROFORMA - PATIENT DATA
+
+PATIENT INFORMATION:
+- Name: aadarsh
+- Age: 23
+- Gender: Male
+- Date: 2025-09-22
+- Occupation: student
+- Address: new york
+
+CHIEF COMPLAINT:
+- Fever Present: No
+- Duration: 0 days
+- Onset: Gradual
+
+HISTORY OF PRESENTING ILLNESS:
+1. Characteristics of Fever:
+   - Frequency: Comes and goes
+   - Timing: Both
+   - Maximum Temperature: 92 F
+
+2. Associated Symptoms:
+   - Chills and Shivering: No
+   - Sweating: No
+   - Fatigue: No
+   - Headache: No
+   - Muscle Pain: No
+   - Joint Pain: No
+   - Rash: No
+   
+   - Cough: No
+   
+   - Sore Throat: No
+   - Nasal Discharge: No
+   - Abdominal Pain: No
+   - Nausea/Vomiting: No
+   - Diarrhea: No
+   - Urinary Symptoms: No
+
+3. Fever Progression: Improving
+
+PAST MEDICAL HISTORY:
+- Chronic Illnesses: hypertension
+- Previous Fever/Infections: none
+
+MEDICATION HISTORY:
+- Allergies: none
+- Current Medications: none
+- Fever Treatment History: none
+
+SOCIAL HISTORY:
+- Smoking: No
+- Alcohol: No
+- Travel History: none
+- Living Conditions: overcrowding
+
+EXPOSURE HISTORY:
+- Contact with Sick Individuals: yes, my roommate is sick
+- Mosquito/Vector Exposure: none
+- Contaminated Food/Water Exposure: maybe
+
+ADDITIONAL NOTES:
+None
+
+PROVISIONAL DIAGNOSIS AND NEXT STEPS:
+
+Provisional Diagnosis:
+The patient, Aadarsh, presents with no current fever but has a history of intermittent fever that has been improving. He reports no other associated symptoms such as chills, sweating, fatigue, headache, muscle pain, joint pain, rash, cough, sore throat, nasal discharge, abdominal pain, nausea/vomiting, diarrhea, or urinary symptoms. He has a history of hypertension but is currently not on any medications. He also reports potential exposure to a sick individual (his roommate) and possible contaminated food or water.
+
+The information provided is insufficient for a definitive diagnosis. However, considering the patient's history of intermittent fever and potential exposure to a sick individual and possibly contaminated food or water, the differential diagnoses could include a mild viral infection, foodborne illness, or bacterial infection.
+
+Next Steps:
+1. Further Investigation: To confirm the diagnosis, additional investigations are needed. These could include a complete blood count (CBC), blood cultures, urinalysis, and stool cultures, given the potential exposure to contaminated food or water. If the patient's roommate has a diagnosed illness, it would be helpful to know the nature of this illness to assess if Aadarsh could have been exposed to the same.
+
+2. Symptom Management: If the patient develops a fever again or any other symptoms, over-the-counter antipyretics and adequate hydration may be recommended for symptom management.
+
+3. Follow-up: A follow-up appointment should be scheduled within a week or sooner if the patient's symptoms worsen or new symptoms develop. If the patient's symptoms resolve completely, he should still be encouraged to attend the follow-up to ensure complete recovery.
+
+4. Preventive Measures: The patient should be advised on preventive measures such as good personal hygiene, safe food handling practices, and avoiding close contact with sick individuals to prevent potential future infections. Given the patient's living conditions (overcrowding), he should also be educated on the importance of maintaining a clean living environment to minimize the risk of infections.
+
+5. Hypertension Management: Although the patient is not currently on any medications for hypertension, it would be important to assess his blood pressure and discuss appropriate management strategies, including lifestyle modifications and potentially antihypertensive medication, if needed. Regular monitoring of his blood pressure would also be recommended.
+
+Assessment completed on: 2025-09-22 21:25:30
